@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pavithra S | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-logo">Pavithra<span>S</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#coding">Coding</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Pavithra S</h1>
+      <h2 class="hero-role">Electronics & Communication Engineering Student</h2>
+      <p class="hero-sub">Passionate about building tech solutions · Full Stack Enthusiast · Problem Solver</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" onclick="copyToClipboard('pavithra.s2024ece@sece.ac.in', 'Email'); return false;" title="Copy Email"><i class="fas fa-envelope"></i></a>
+        <a href="#" onclick="copyToClipboard('9344271697', 'Phone number'); return false;" title="Copy Phone"><i class="fas fa-phone"></i></a>
+        <a href="https://linkedin.com/in/pavithra-s-864aa8333" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Pavithrajothika" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-inner"><img src="profile.png" alt="Pavithra S" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2024 – 2028</span>
+          <h3>B.E. Electronics & Communication Engineering</h3>
+          <p class="institute">Sri Eshwar College of Engineering</p>
+          <span class="badge">CGPA: 7.89</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2022 – 2024</span>
+          <h3>HSC</h3>
+          <p class="institute">Government Girls Higher Secondary School</p>
+          <span class="badge">92.6%</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2021 – 2022</span>
+          <h3>SSLC</h3>
+          <p class="institute">Government Girls Higher Secondary School</p>
+          <span class="badge">84.6%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section-alt" id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class="fas fa-code"></i>
+        <h4>Programming</h4>
+        <p>C, Java</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-sitemap"></i>
+        <h4>Core Concepts</h4>
+        <p>Data Structures & Algorithms</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-globe"></i>
+        <h4>Web Technologies</h4>
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-tools"></i>
+        <h4>Tools</h4>
+        <p>VS Code, GitHub, Canva, Excel, PowerPoint,Postman</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+       <div class="project-card featured">
+        <div class="project-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>Learning Management System</h3>
+        <p class="internship-badge"><i class="fas fa-snowflake"></i> Winter Intern Project</p>
+        <p>Full-stack LMS with Student, Instructor & Admin dashboards. Course enrollment, video learning, progress tracking, and certificate generation.</p>
+        <div class="project-tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
+        <div class="project-links">
+          <a href="https://github.com/Pavithrajothika/lms-frontend" target="_blank" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://lms-frontend-2u6j.onrender.com" target="_blank" class="btn btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+
+      
+
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-calendar-check"></i></div>
+        <h3>Leave Management System</h3>
+        <p>Role-based leave system for employees, managers, and admins. Features leave requests, approvals, notifications, and a centralized dashboard.</p>
+        <div class="project-tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>Thymeleaf</span></div>
+        <div class="project-links">
+          <a href="https://github.com/Pavithrajothika/pavithra-leave-management" target="_blank" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+     
+
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-truck-pickup"></i></div>
+        <h3>Local Pickup Scheduler</h3>
+        <p>Built a pickup management system enabling users to schedule and track pickup requests, manage items, update statuses, and generate reports using Spring Boot, Spring Data JPA, MySQL, and Postman.</p>
+        <div class="project-tags"><span>Spring Boot</span><span>MySQL</span><span>REST API</span><span>Spring Data JPA</span></div>
+        <div class="project-links">
+          <a href="https://github.com/Pavithrajothika/local_pickup_schedular" target="_blank" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+        <h3>Diorworld – E-Commerce Website</h3>
+        <p>Seamless, personalized e-commerce platform focused on sustainability, customer satisfaction, and improved shopping experience.</p>
+        <div class="project-tags"><span>Web</span><span>E-Commerce</span><span>UX</span></div>
+        <div class="project-links">
+          <a href="https://github.com/Pavithrajothika/e-wave-website" target="_blank" class="btn btn-sm btn-ghost"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://pavithrajothika.github.io/e-wave-website/" target="_blank" class="btn btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="section section-alt" id="certifications">
+    <h2 class="section-title">Certifications</h2>
+    <div class="cert-grid">
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>C Certification</h4><p>SoloLearn · 2024</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>DSA Certification</h4><p>Udemy · 2025</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>Java 50 Challenges</h4><p>Skillrack · 2025</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>SQL Basic (Standard)</h4><p>Skillrack · 2025</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>SQL Basic Certificate</h4><p>HackerRank · 2025</p></div></div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section class="section" id="achievements">
+    <h2 class="section-title">Achievements</h2>
+    <div class="achieve-grid">
+      <div class="achieve-card">
+        <div class="trophy"><i class="fas fa-trophy"></i></div>
+        <div>
+          <h4>Second Runner-up</h4>
+          <p>Freshathon · Sri Eshwar College of Engineering · 2025</p>
+        </div>
+      </div>
+      <div class="achieve-card">
+        <div class="trophy"><i class="fas fa-trophy"></i></div>
+        <div>
+          <h4>Second Runner-up</h4>
+          <p>Creatathon · Sri Eshwar College of Engineering · 2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coding Profiles -->
+  <section class="section section-alt" id="coding">
+    <h2 class="section-title">Coding Profiles</h2>
+    <div class="coding-grid">
+      <div class="coding-card">
+        <div class="coding-logo leetcode">LC</div>
+        <h3>LeetCode</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> 90+ Problems Solved</li>
+          <li><i class="fas fa-globe"></i> Global Rank: 708,591</li>
+          <li><i class="fas fa-star"></i> Rating: 1,384</li>
+        </ul>
+        <a href="https://leetcode.com/u/RohNrQ2uLe/" target="_blank" class="btn btn-sm">View Profile</a>
+      </div>
+      <div class="coding-card">
+        <div class="coding-logo skillrack">SR</div>
+        <h3>Skillrack</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> 870+ Problems Solved</li>
+          <li><i class="fas fa-medal"></i> 190+ Bronze Medals</li>
+        </ul>
+        <a href="https://www.skillrack.com/faces/resume.xhtml?id=515297&key=389677861c46c5aec4850a9904c4053adc50c9cd" target="_blank" class="btn btn-sm">View Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-grid">
+      <a class="contact-card" href="#" onclick="copyToClipboard('pavithra.s2024ece@sece.ac.in', 'Email'); return false;">
+        <i class="fas fa-envelope"></i>
+        <div><h4>Email</h4><p>pavithra.s2024ece@sece.ac.in</p></div>
+      </a>
+      <a class="contact-card" href="#" onclick="copyToClipboard('9344271697', 'Phone number'); return false;">
+        <i class="fas fa-phone"></i>
+        <div><h4>Phone</h4><p>9344271697</p></div>
+      </a>
+      <a class="contact-card" href="https://linkedin.com/in/pavithra-s-864aa8333" target="_blank">
+        <i class="fab fa-linkedin"></i>
+        <div><h4>LinkedIn</h4><p>pavithra-s-864aa8333</p></div>
+      </a>
+      <a class="contact-card" href="https://github.com/Pavithrajothika" target="_blank">
+        <i class="fab fa-github"></i>
+        <div><h4>GitHub</h4><p>Pavithrajothika</p></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Designed & Built by <span>Pavithra S</span> · 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
